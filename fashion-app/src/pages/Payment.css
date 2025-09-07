@@ -1,0 +1,85 @@
+/* src/pages/Payment.css */
+
+.payment-container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #fff0f5;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #ffcce0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.payment-container h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #cc3366;
+}
+
+.payment-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.order-summary,
+.payment-form {
+  flex: 1 1 400px;
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.order-summary h3,
+.payment-form h3 {
+  color: #cc3366;
+  margin-bottom: 1rem;
+}
+
+.order-summary ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 1rem;
+}
+
+.order-summary li {
+  margin-bottom: 0.5rem;
+}
+
+.payment-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.payment-form input {
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.payment-form .row {
+  display: flex;
+  gap: 1rem;
+}
+
+.payment-form button {
+  padding: 0.75rem;
+  background-color: #c9265c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.payment-form button:hover {
+  background-color: #960e3b;
+}
+
+@media (max-width: 768px) {
+  .payment-content {
+    flex-direction: column;
+  }
+}

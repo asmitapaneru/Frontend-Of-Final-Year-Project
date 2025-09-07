@@ -1,0 +1,79 @@
+/* src/pages/Home.css */
+
+.home-page {
+  width: 100%;
+  max-width: 100%; /* Ensure it stretches full width */
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 2rem auto;
+  justify-content: center;
+  width: 100%;
+  padding: 0 1rem;
+}
+
+.search-input {
+  padding: 0.6rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  min-width: 200px;
+  flex: 1;
+  max-width: 300px;
+}
+
+.filter-bar select {
+  padding: 0.6rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  min-width: 160px;
+  flex: 1;
+  max-width: 200px;
+}
+
+/* Skeleton Grid Matches Product Grid Width */
+.skeleton-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 1rem 2rem;
+  width: 100%;
+}
+
+.skeleton-box {
+  height: 320px;
+  background: linear-gradient(-90deg, #f5dbe5 0%, #f3f3f3 50%, #f5dbe5 100%);
+  background-size: 400% 400%;
+  animation: pulse 1.2s ease-in-out infinite;
+  border-radius: 10px;
+}
+
+@keyframes pulse {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .filter-bar {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .search-input,
+  .filter-bar select {
+    width: 100%;
+    max-width: 90%;
+  }
+}

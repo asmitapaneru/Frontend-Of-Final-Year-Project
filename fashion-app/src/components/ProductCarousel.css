@@ -1,0 +1,60 @@
+/* ProductCarousel.css */
+
+.carousel-container {
+  width: 100%;
+  max-width: 960px;
+  margin: 40px auto;
+  padding: 0 16px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.carousel-slide {
+  position: relative;
+}
+
+.carousel-slide img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.carousel-slide img:hover {
+  transform: scale(1.02);
+}
+
+.carousel-caption {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.slick-dots li button:before {
+  font-size: 10px;
+  color: #d81b60;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #ad1457;
+}
+
+@media (max-width: 768px) {
+  .carousel-slide img {
+    height: 220px;
+  }
+
+  .carousel-caption {
+    font-size: 0.9rem;
+    padding: 6px 10px;
+  }
+}

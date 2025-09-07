@@ -1,0 +1,38 @@
+/* src/pages/AdminLogin.css */
+.admin-login-container {
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 2rem;
+  background: #fce4ec;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.admin-login-container h2 {
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #a83257;
+}
+
+.admin-login-container input {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.admin-login-container button {
+  width: 100%;
+  padding: 0.8rem;
+  background-color: #a83257;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.admin-login-container button:hover {
+  background-color: #8c0935;
+}

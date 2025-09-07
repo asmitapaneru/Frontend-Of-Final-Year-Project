@@ -1,4 +1,4 @@
-/* src/components/ProductSection.css */
+src/components/ProductSection.css
 
 .product-section {
   padding: 4rem 5%;
@@ -63,6 +63,7 @@
   cursor: pointer;
   font-weight: bold;
   transition: background 0.3s;
+  text-decoration: none; 
 }
 
 .product-btn:hover {
